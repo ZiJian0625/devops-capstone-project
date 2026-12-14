@@ -1,3 +1,8 @@
+---
+name: User Story
+about: Create a user story for the product backlog
+---
+
 **As a** [role]
 **I need** [function]
 **So that** [benefit]
