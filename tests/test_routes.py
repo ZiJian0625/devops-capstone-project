@@ -73,7 +73,6 @@ class TestAccountService(TestCase):
         # Check for the CORS header
         self.assertEqual(response.headers.get('Access-Control-Allow-Origin'), '*')
 
-
     ######################################################################
     #  H E L P E R   M E T H O D S
     ######################################################################
